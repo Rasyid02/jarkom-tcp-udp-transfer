@@ -1,0 +1,22 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# File sampel uji & hasil transfer biner (dibuat otomatis oleh utils.py / server)
+test_files/*.bin
+received_files/*
+!received_files/.gitkeep
+
+# Hasil tangkapan Wireshark berukuran besar
+*.pcap
+*.pcapng
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
